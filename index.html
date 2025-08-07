@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Post de Instagram</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        .post-container {
+            background-color: white;
+            width: 320px;
+            border: 1px solid #dbdbdb;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; 
+            padding: 10px;
+            border-bottom: 1px solid #dbdbdb;
+        }
+        .top-bar .logo {
+         height: 30px;
+        }
+          .top-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Espacio entre los íconos, no hacia el borde */
+}
+.top-icons img {
+    height: 24px;
+    cursor: pointer;
+}
+        .top-bar img {
+            height: 30px;
+        }
+
+        .user-section {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+        .user-section img {
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .post-image img {
+            width: 100%;
+        }
+        .icons {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px;
+        }
+        .icons img {
+            height: 24px;
+            margin-right: 10px;
+        }
+        .likes {
+            padding: 0 10px;
+            font-weight: bold;
+        }
+        .caption {
+            padding: 0 10px 10px 10px;
+        }
+        .caption b {
+            margin-right: 5px;
+        }
+        .hashtags {
+            color: #00376b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="post-container">
+    <!-- Barra superior con logo -->
+    <div class="top-bar">
+    <img src="imagen/instagram_logo.png" alt="Instagram Logo" class="logo">
+
+    <div class="top-icons">
+        <img src="imagen/like.png" alt="Like">
+        <img src="imagen/mensaje.jpg.png" alt="Mensajes">
+    </div>
+    </div>
+
+    <!-- Usuario -->
+    <div class="user-section">
+        <img src="imagen/profile.jpg" alt="Perfil">
+        <span><b>edgard_fg</b></span>
+    </div>
+
+    <!-- Imagen del post -->
+    <div class="post-image">
+        <img src="imagen/post.jpg" alt="Publicación">
+    </div>
+
+    <!-- Iconos -->
+    <div class="icons">
+        <div>
+            <img src="imagen/like.PNG" alt="Like"> 
+            <img src="imagen/comment.JPG" alt="Comment">
+            <img src="imagen/share.JPG" alt="Share">
+        </div>
+        <img src="imagen/save.jpg" alt="Save">
+    </div>
+
+    <!-- Likes -->
+    <div class="likes">
+    </div>
+
+    <!-- Descripción -->
+    <div class="caption">
+        <b>edgard_fg</b> ¡+10 para empezar el semestreeee!	. <br>
+        <span class="hashtags">#SomosGestión
+                           #VidaUniversitaria
+                             #PrimerDía
+        
+    </div>
+</div>
+
+</body>
+</html>

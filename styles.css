@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+
+.insta-container {
+  width: 350px;
+  background-color: white;
+  border: 1px solid #dbdbdb;
+  margin-top: 20px;
+}
+
+.insta-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  font-weight: bold;
+  font-size: 20px;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.header-icons span {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.post {
+  width: 100%;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.profile-pic {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.post-img {
+  width: 100%;
+  height: auto;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  position: relative;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  background-image: url('imagen/iconos.jpg');
+  background-size: 72px 24px; /* 3 íconos en línea horizontal */
+  margin-right: 10px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.like {
+  background-position: 0 0;
+}
+
+.comment {
+  background-position: -24px 0;
+}
+
+.send {
+  background-position: -48px 0;
+}
+
+.icon-right {
+  width: 24px;
+  height: 24px;
+  margin-left: auto;
+  cursor: pointer;
+}
